@@ -1,9 +1,9 @@
 {
-  "version": "1.1.0",
+  "version": "2.1.1",
   "releasePage": "https://github.com/sori08/SoriPlayer-Releases/releases/latest",
-  "downloadUrl": "",
+  "downloadUrl": "https://github.com/sori08/SoriPlayer-Releases/releases/download/v2.1.1/SoriPlayer_Setup_2.1.1.exe",
   "notes": [
-    "Sori Player 정식 버전 1.1.0"
-    "첫 정식 배포 버전"
+    "Sori Player 정식 버전 2.1.0"
+    "정식 배포 버전"
   ]
 }
